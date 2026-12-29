@@ -355,7 +355,7 @@ footer p{font-size:12px;line-height:1.8;}
         <div class="stat"><div class="sn" data-count="6.2" data-dec="1">0</div><div class="sl" id="hs1">ساعات شمس فعلية يومياً</div></div>
         <div class="stat"><div class="sn" data-count="4">0</div><div class="sl" id="hs2">فئات قطرية مخصصة</div></div>
         <div class="stat"><div class="sn" data-count="300" data-suffix="+">0</div><div class="sl" id="hs3">يوم مشمس في السنة</div></div>
-        <div class="stat"><div class="sn" data-count="0.237" data-dec="3"></div><div class="sl" id="hs4">ر.ق سعر شراء الفائض (BeSolar)</div></div>
+        <div class="stat"><div class="sn">0.237</div><div class="sl" id="hs4">ر.ق/ك.و.س رصيد الفائض (BeSolar)</div></div>
       </div>
     </div>
   </section>
@@ -369,7 +369,7 @@ footer p{font-size:12px;line-height:1.8;}
         <img class="cat-img" src="assets/villa.png" alt="فيلا بألواح شمسية">
         <div class="cat-body">
           <h3>🏠 فيلا</h3>
-          <p id="cc-villa">منزل على شبكة كهرماء — هجين شبكي معتمد يبيع الفائض بـ0.237 ر.ق/ك.و.س.</p>
+          <p id="cc-villa">منزل على شبكة كهرماء — هجين شبكي معتمد، رصيد الفائض 0.237 ر.ق/ك.و.س.</p>
           <span class="cat-tag grid" id="ct-villa">يحتاج مقاول معتمد</span>
         </div>
       </div>
@@ -378,7 +378,7 @@ footer p{font-size:12px;line-height:1.8;}
         <div class="cat-body">
           <h3>⛺ عنة — مخيم شتوي</h3>
           <p id="cc-anah">٥ أشهر شتاء — مصمم على أسوأ شهر (ديسمبر–يناير)، سهل الفك والنقل.</p>
-          <span class="cat-tag free" id="ct-anah">بدون تصريح ✓</span>
+          <span class="cat-tag free" id="ct-anah">خارج الشبكة ✓</span>
         </div>
       </div>
       <div class="cat-card" onclick="showPage('calc');setTimeout(()=>selType('azbah'),150)">
@@ -386,7 +386,7 @@ footer p{font-size:12px;line-height:1.8;}
         <div class="cat-body">
           <h3>🌿 عزبة</h3>
           <p id="cc-azbah">نظام دائم خارج الشبكة — غرف ومواشي ومضخات، بديل أوفر بكثير من الديزل.</p>
-          <span class="cat-tag free" id="ct-azbah">بدون تصريح ✓</span>
+          <span class="cat-tag free" id="ct-azbah">خارج الشبكة ✓</span>
         </div>
       </div>
       <div class="cat-card" onclick="showPage('calc');setTimeout(()=>selType('personal'),150)">
@@ -394,7 +394,7 @@ footer p{font-size:12px;line-height:1.8;}
         <div class="cat-body">
           <h3>🔌 شخصي</h3>
           <p id="cc-personal">جهاز أو جهازين — نظام صغير بسيط بأقل تكلفة ممكنة.</p>
-          <span class="cat-tag free" id="ct-personal">بدون تصريح ✓</span>
+          <span class="cat-tag free" id="ct-personal">خارج الشبكة ✓</span>
         </div>
       </div>
     </div>
@@ -436,7 +436,7 @@ footer p{font-size:12px;line-height:1.8;}
         <div class="ftitle" id="step1-title">١. نوع الاستخدام</div>
         <div class="tcards">
           <div class="tcard" id="card-villa" onclick="selType('villa')"><div class="ticon">🏠</div><div class="tname" id="t-villa">فيلا</div><div class="tdesc" id="td-villa">على شبكة كهرماء</div></div>
-          <div class="tcard" id="card-anah" onclick="selType('anah')"><div class="ticon">⛺</div><div class="tname" id="t-anah">عنة (مخيم شتوي)</div><div class="tdesc" id="td-anah">٥ أشهر · بدون تصريح</div></div>
+          <div class="tcard" id="card-anah" onclick="selType('anah')"><div class="ticon">⛺</div><div class="tname" id="t-anah">عنة (مخيم شتوي)</div><div class="tdesc" id="td-anah">٥ أشهر · خارج الشبكة</div></div>
           <div class="tcard" id="card-azbah" onclick="selType('azbah')"><div class="ticon">🌿</div><div class="tname" id="t-azbah">عزبة</div><div class="tdesc" id="td-azbah">دائمة · خارج الشبكة</div></div>
           <div class="tcard" id="card-personal" onclick="selType('personal')"><div class="ticon">🔌</div><div class="tname" id="t-personal">شخصي</div><div class="tdesc" id="td-personal">جهاز أو جهازين</div></div>
         </div>
@@ -533,7 +533,7 @@ footer p{font-size:12px;line-height:1.8;}
                 <input type="number" id="eq-ikw" value="0" min="0" max="30" step="0.5"></div>
               <div class="field"><label id="eq-itype-l">نوع الانفرتر</label>
                 <select id="eq-itype">
-                  <option value="offgrid" selected>Off-grid كل-في-واحد — للعزبة/العنة (بدون تصريح)</option>
+                  <option value="offgrid" selected data-ar="Off-grid كل-في-واحد — للعزبة/العنة" data-en="Off-grid all-in-one — farm/camp">Off-grid كل-في-واحد — للعزبة/العنة</option>
                   <option value="hybrid">هجين شبكي Hybrid — للفيلا (BeSolar)</option>
                   <option value="ongrid">On-grid فقط — يحتاج شبكة قائمة (يتوقف عند انقطاعها)</option>
                 </select></div>
@@ -583,7 +583,7 @@ footer p{font-size:12px;line-height:1.8;}
       <!-- ANAH -->
       <div class="bsec" id="sec-anah">
         <div class="fcard">
-          <div class="warn" id="anah-warn">العنة: التصميم على أسوأ شهر تشغيلي (ديسمبر–يناير ~٥ ساعات شمس فعلية) · منظومة Off-grid مستقلة — لا تحتاج تصريح كهرماء</div>
+          <div class="warn" id="anah-warn">العنة: التصميم على أسوأ شهر تشغيلي (ديسمبر–يناير ~٥ ساعات شمس فعلية) · منظومة مستقلة تماماً — لا يلزم طلب ربط لدى كهرماء؛ يجب الالتزام بمتطلبات السلامة</div>
           <div class="g2">
             <div class="field"><label id="l-anah-region">المنطقة</label>
               <select id="a-region"><option value="5.0">عموم البراري</option><option value="5.3">الشمال / الزبارة</option><option value="5.1">الوكرة / سمسمة</option><option value="4.9">الخور</option></select></div>
@@ -608,7 +608,7 @@ footer p{font-size:12px;line-height:1.8;}
       <!-- AZBAH -->
       <div class="bsec" id="sec-azbah">
         <div class="fcard">
-          <div class="warn">العزبة: نظام دائم خارج الشبكة — مصمم على أسوأ شهر في السنة · لا تحتاج تصريح كهرماء · ثنائي الوجه على الرمل يكسب 15–22% إضافية</div>
+          <div class="warn" data-ar="العزبة: نظام دائم خارج الشبكة — مصمم على أسوأ شهر في السنة · لا يلزم طلب ربط لدى كهرماء؛ يجب الالتزام بمتطلبات السلامة · ثنائي الوجه على الرمل يكسب 15–22% إضافية" data-en="Farm: permanent off-grid system — designed for the worst month · no Kahramaa grid-connection application; safety requirements still apply · bifacial on sand yields 15–22% extra">العزبة: نظام دائم خارج الشبكة — مصمم على أسوأ شهر في السنة · لا يلزم طلب ربط لدى كهرماء؛ يجب الالتزام بمتطلبات السلامة · ثنائي الوجه على الرمل يكسب 15–22% إضافية</div>
           <div class="g2">
             <div class="field"><label>المنطقة</label>
               <select id="az-region"><option value="5.2">الريان / الشيحانية</option><option value="5.3">الشمال</option><option value="5.1">الوكرة</option><option value="4.9">الخور</option><option value="5.0">البراري</option></select></div>
@@ -859,13 +859,13 @@ const T={
     'h-title':'طاقة <span>الشمس</span><br>في متناول الجميع',
     'h-sub':'احسب منظومتك الشمسية بدقة هندسية على بيانات قطر الحقيقية — الألواح والبطاريات والانفرتر والتكلفة بالريال، مع دليل تركيب مرئي خطوة بخطوة. مجاناً وبدون تسجيل.',
     'h-btn1':'ابدأ الحساب','h-btn2':'دليل التركيب المرئي',
-    'hs1':'ساعات شمس فعلية يومياً','hs2':'فئات قطرية مخصصة','hs3':'يوم مشمس في السنة','hs4':'ر.ق سعر شراء الفائض (BeSolar)',
+    'hs1':'ساعات شمس فعلية يومياً','hs2':'فئات قطرية مخصصة','hs3':'يوم مشمس في السنة','hs4':'ر.ق/ك.و.س رصيد الفائض (BeSolar)',
     'cat-badge':'اختار فئتك','cat-h':'أي مشروع <span>يناسبك؟</span>',
     'cat-p':'أربع فئات مصممة للحياة القطرية — كل فئة لها حساباتها ومعداتها وطريقة تركيبها الخاصة.',
-    'cc-villa':'منزل على شبكة كهرماء — هجين شبكي معتمد يبيع الفائض بـ0.237 ر.ق/ك.و.س.','ct-villa':'يحتاج مقاول معتمد',
-    'cc-anah':'٥ أشهر شتاء — مصمم على أسوأ شهر (ديسمبر–يناير)، سهل الفك والنقل.','ct-anah':'بدون تصريح ✓',
-    'cc-azbah':'نظام دائم خارج الشبكة — غرف ومواشي ومضخات، بديل أوفر بكثير من الديزل.','ct-azbah':'بدون تصريح ✓',
-    'cc-personal':'جهاز أو جهازين — نظام صغير بسيط بأقل تكلفة ممكنة.','ct-personal':'بدون تصريح ✓',
+    'cc-villa':'منزل على شبكة كهرماء — هجين شبكي معتمد، رصيد الفائض 0.237 ر.ق/ك.و.س.','ct-villa':'يحتاج مقاول معتمد',
+    'cc-anah':'٥ أشهر شتاء — مصمم على أسوأ شهر (ديسمبر–يناير)، سهل الفك والنقل.','ct-anah':'خارج الشبكة ✓',
+    'cc-azbah':'نظام دائم خارج الشبكة — غرف ومواشي ومضخات، بديل أوفر بكثير من الديزل.','ct-azbah':'خارج الشبكة ✓',
+    'cc-personal':'جهاز أو جهازين — نظام صغير بسيط بأقل تكلفة ممكنة.','ct-personal':'خارج الشبكة ✓',
     'why-badge':'لماذا شمسي','why-h':'الأداة الوحيدة <span>المصممة لقطر</span>',
     'wc1h':'بيانات قطرية حقيقية','wc1p':'ساعات شمس مقيسة فعلياً في الدوحة مع خصم الحرارة والغبار — لا أرقام مثالية مبالغ فيها.',
     'wc2h':'التكلفة بالريال','wc2p':'كل نتيجة تأتي بسعرها التقريبي من سوق التجزئة القطري — تعرف ميزانيتك قبل ما تشتري.',
@@ -877,7 +877,7 @@ const T={
     'c-sub':'اختار فئتك وأدخل بياناتك — يطلع لك النظام كاملاً مع التكلفة بالريال ومخططات التوصيل.',
     'step1-title':'١. نوع الاستخدام','step2-title':'٢. الأجهزة تشتغل على كم فولت؟',
     't-villa':'فيلا','td-villa':'على شبكة كهرماء',
-    't-anah':'عنة (مخيم شتوي)','td-anah':'٥ أشهر · بدون تصريح',
+    't-anah':'عنة (مخيم شتوي)','td-anah':'٥ أشهر · خارج الشبكة',
     't-azbah':'عزبة','td-azbah':'دائمة · خارج الشبكة',
     't-personal':'شخصي','td-personal':'جهاز أو جهازين',
     'vac-sub':'يحتاج انفرتر','v12-sub':'بدون انفرتر','v24-sub':'بدون انفرتر',
@@ -892,7 +892,7 @@ const T={
     'eq-inv-title':'🔄 الانفرتر (اختياري)','eq-ikw-l':'قدرة الانفرتر (كيلوواط) — 0 للتلقائي','eq-itype-l':'نوع الانفرتر',
     'step3-villa':'٤. بيانات الفيلا','l-region':'المنطقة','l-bill':'فاتورة الكهرباء الشهرية (ريال)',
     'l-tariff':'نوع اشتراك كهرماء (لتحويل الفاتورة)','l-kwh':'الاستهلاك الشهري (كيلوواط/ساعة)','l-bdays':'أيام احتياط بطارية',
-    'anah-warn':'العنة: التصميم على أسوأ شهر تشغيلي (ديسمبر–يناير ~٥ ساعات شمس فعلية) · منظومة Off-grid مستقلة — لا تحتاج تصريح كهرماء',
+    'anah-warn':'العنة: التصميم على أسوأ شهر تشغيلي (ديسمبر–يناير ~٥ ساعات شمس فعلية) · منظومة مستقلة تماماً — لا يلزم طلب ربط لدى كهرماء؛ يجب الالتزام بمتطلبات السلامة',
     'l-anah-region':'المنطقة','l-anah-bdays':'أيام احتياط بطارية','anah-dev-title':'أجهزة العنة','add-anah':'+ أضف جهاز',
     'dh-name':'الجهاز','dh-w':'واط','dh-hd':'☀ نهار','dh-hn':'🌙 ليل','dh-q':'عدد',
     'l-rooms':'عدد الغرف','ls-title':'المواشي والطيور',
@@ -911,13 +911,13 @@ const T={
     'h-title':'Solar <span>Energy</span><br>For Everyone',
     'h-sub':'Calculate your solar system with engineering precision on real Qatar data — panels, batteries, inverter and cost in QAR, with a visual step-by-step install guide. Free, no registration.',
     'h-btn1':'Start Calculating','h-btn2':'Visual Install Guide',
-    'hs1':'Real sun hours daily','hs2':'Qatar-specific categories','hs3':'Sunny days per year','hs4':'QAR surplus buyback (BeSolar)',
+    'hs1':'Real sun hours daily','hs2':'Qatar-specific categories','hs3':'Sunny days per year','hs4':'QAR/kWh export credit (BeSolar)',
     'cat-badge':'Choose your category','cat-h':'Which project <span>suits you?</span>',
     'cat-p':'Four categories designed for Qatari life — each with its own calculations, equipment and install method.',
-    'cc-villa':'Home on Kahramaa grid — certified hybrid sells surplus at 0.237 QAR/kWh.','ct-villa':'Certified contractor required',
-    'cc-anah':'5 winter months — designed for worst month (Dec–Jan), easy to dismantle & move.','ct-anah':'No permit ✓',
-    'cc-azbah':'Permanent off-grid system — rooms, livestock & pumps, far cheaper than diesel.','ct-azbah':'No permit ✓',
-    'cc-personal':'One or two devices — small simple system at minimal cost.','ct-personal':'No permit ✓',
+    'cc-villa':'Home on Kahramaa grid — certified hybrid, export credit of 0.237 QAR/kWh.','ct-villa':'Certified contractor required',
+    'cc-anah':'5 winter months — designed for worst month (Dec–Jan), easy to dismantle & move.','ct-anah':'Off-grid ✓',
+    'cc-azbah':'Permanent off-grid system — rooms, livestock & pumps, far cheaper than diesel.','ct-azbah':'Off-grid ✓',
+    'cc-personal':'One or two devices — small simple system at minimal cost.','ct-personal':'Off-grid ✓',
     'why-badge':'Why Shamsi','why-h':'The Only Tool <span>Made for Qatar</span>',
     'wc1h':'Real Qatar Data','wc1p':'Sun hours actually measured in Doha with heat & dust derating — no inflated ideal numbers.',
     'wc2h':'Cost in QAR','wc2p':'Every result comes with its approximate price from Qatar retail market — know your budget before buying.',
@@ -929,7 +929,7 @@ const T={
     'c-sub':'Choose your category and enter your data — get the full system with QAR cost and wiring diagrams.',
     'step1-title':'1. Usage Type','step2-title':'2. What voltage are your devices?',
     't-villa':'Villa','td-villa':'On Kahramaa grid',
-    't-anah':'Winter Camp (Anah)','td-anah':'5 months · no permit',
+    't-anah':'Winter Camp (Anah)','td-anah':'5 months · off-grid',
     't-azbah':'Farm (Azbah)','td-azbah':'Permanent · off-grid',
     't-personal':'Personal','td-personal':'One or two devices',
     'vac-sub':'Requires inverter','v12-sub':'No inverter','v24-sub':'No inverter',
@@ -944,7 +944,7 @@ const T={
     'eq-inv-title':'🔄 Inverter (optional)','eq-ikw-l':'Inverter power (kW) — 0 for auto','eq-itype-l':'Inverter type',
     'step3-villa':'4. Villa Details','l-region':'Region','l-bill':'Monthly electricity bill (QAR)',
     'l-tariff':'Kahramaa subscription type (for bill conversion)','l-kwh':'Monthly consumption (kWh)','l-bdays':'Battery backup days',
-    'anah-warn':'Winter camp: designed for worst operating month (Dec–Jan ~5 real sun hours) · standalone off-grid — no Kahramaa permit needed',
+    'anah-warn':'Winter camp: designed for worst operating month (Dec–Jan ~5 real sun hours) · fully off-grid — no Kahramaa grid-connection application; safety requirements still apply',
     'l-anah-region':'Region','l-anah-bdays':'Battery backup days','anah-dev-title':'Camp devices','add-anah':'+ Add device',
     'dh-name':'Device','dh-w':'Watts','dh-hd':'☀ Day','dh-hn':'🌙 Night','dh-q':'Qty',
     'l-rooms':'Number of rooms','ls-title':'Livestock & Poultry',
@@ -1061,9 +1061,9 @@ const RECS={
     agm:{name:'AGM 150Ah',spec:'12V · DoD 50٪ · 600 دورة',badge:'للأنظمة الصغيرة',v:12,ah:150,dod:0.5,why:'مناسبة للأنظمة الصغيرة والشخصية — لا تحتاج صيانة'},
   },
   inv:{
-    villa:{name:'Sungrow SH5.0RS هجين شبكي',spec:'5kW · Hybrid On-grid · معتمد كهرماء',badge:'للفيلا — BeSolar',kw:5,why:'هجين شبكي معتمد ضمن برنامج كهرماء — يبيع الفائض بـ0.237 ر.ق/ك.و.س (يحتاج مقاول معتمد وعداد ثنائي الاتجاه)'},
-    azbah:{name:'Growatt SPF 5000 ES',spec:'5kW · Off-grid كل-في-واحد · 48V · MPPT مدمج',badge:'للعزبة — بدون تصريح',kw:5,why:'يولّد شبكته الخاصة بدون كهرماء — لا يحتاج أي تصريح، وجهد 48V يقلل سخونة الكيبلات في حرارة قطر'},
-    anah:{name:'Growatt SPF 3000 / Deye 3kW',spec:'3kW · Off-grid كل-في-واحد · 24V · MPPT مدمج',badge:'للعنة — بدون تصريح',kw:3,why:'كل-في-واحد سهل الفك والنقل الموسمي — منظم MPPT والشاحن مدمجون فيه'},
+    villa:{name:'Sungrow SH5.0RS هجين شبكي',spec:'5kW · Hybrid On-grid · معتمد كهرماء',badge:'للفيلا — BeSolar',kw:5,why:'هجين شبكي معتمد ضمن برنامج كهرماء — يحتسب الفائض كرصيد بـ0.237 ر.ق/ك.و.س (يحتاج مقاول معتمد وعداد ثنائي الاتجاه)'},
+    azbah:{name:'Growatt SPF 5000 ES',spec:'5kW · Off-grid كل-في-واحد · 48V · MPPT مدمج',badge:'للعزبة — خارج الشبكة',badgeEn:'Farm — off-grid',kw:5,why:'يولّد شبكة مستقلة، ولا يلزم طلب ربط لدى كهرماء عند الفصل التام؛ يجب الالتزام بمتطلبات السلامة. جهد 48V يقلل سخونة الكيبلات في حرارة قطر',whyEn:'Generates a standalone grid. No Kahramaa grid-connection application if fully disconnected; safety requirements still apply. 48V reduces cable heating in Qatar.'},
+    anah:{name:'Growatt SPF 3000 / Deye 3kW',spec:'3kW · Off-grid كل-في-واحد · 24V · MPPT مدمج',badge:'للعنة — خارج الشبكة',badgeEn:'Camp — off-grid',kw:3,why:'كل-في-واحد سهل الفك والنقل الموسمي — منظم MPPT والشاحن مدمجون فيه',whyEn:'All-in-one unit for easy seasonal removal and transport; integrated MPPT controller and charger.'},
     small:{name:'Off-grid 1kW موجة نقية',spec:'1kW · Pure Sine Wave · 12/24V',badge:'للشخصي',kw:1,why:'انفرتر صغير بموجة جيبية نقية — آمن للأجهزة الحساسة'},
   }
 };
@@ -1129,12 +1129,12 @@ function renderRecs(){
     `<div class="eq-rec ${cls}"><div class="er-ico">${ico}</div><div class="er-type">${type}</div><div class="er-main">${name}</div><div class="er-spec">${spec}</div><div class="er-badge">${badge}</div></div>`;
   let html=card('panel','☀',a?'اللوح الشمسي':'Solar Panel',panelRec.name,panelRec.spec,panelRec.badge);
   html+=card('batt','🔋',a?'البطارية':'Battery',battRec.name,battRec.spec,battRec.badge);
-  if(invRec) html+=card('inv','🔄',a?'الانفرتر':'Inverter',invRec.name,invRec.spec,invRec.badge);
+  if(invRec) html+=card('inv','🔄',a?'الانفرتر':'Inverter',invRec.name,invRec.spec,a?invRec.badge:(invRec.badgeEn||invRec.badge));
   ge('eq-rec-grid').style.gridTemplateColumns=invRec?'1fr 1fr 1fr':'1fr 1fr';
   ge('eq-rec-grid').innerHTML=html;
   ge('eq-why').textContent=a
     ?`اللوح: ${panelRec.why} · البطارية: ${battRec.why}${invRec?' · الانفرتر: '+invRec.why:''}`
-    :`Panel: ${panelRec.why} · Battery: ${battRec.why}${invRec?' · Inverter: '+invRec.why:''}`;
+    :`Panel: ${panelRec.why} · Battery: ${battRec.why}${invRec?' · Inverter: '+(invRec.whyEn||invRec.why):''}`;
   updateBattNote();
 }
 function updateBattNote(){
@@ -1182,8 +1182,8 @@ function vBill(){
   else if(note){
     note.style.display='block';
     note.textContent=lang==='ar'
-      ?'كهرباء المواطن مجانية — أدخل استهلاكك الشهري (ك.و.س) من الفاتورة مباشرة. فائدة الشمسي للفيلا القطرية: الاستقلالية والطوارئ وبيع الفائض عبر BeSolar (0.237 ر.ق/ك.و.س)، وليس توفير الفاتورة.'
-      :'Citizen electricity is free — enter monthly kWh directly from the bill. For Qatari villas, solar is for independence, backup and BeSolar surplus sale (0.237 QAR/kWh) — not bill savings.';
+      ?'كهرباء المواطن مجانية — أدخل استهلاكك الشهري (ك.و.س) من الفاتورة مباشرة. فائدة الشمسي للفيلا القطرية: الاستقلالية والطوارئ واحتساب رصيد الفائض عبر BeSolar (0.237 ر.ق/ك.و.س)، وليس توفير الفاتورة.'
+      :'Citizen electricity is free — enter monthly kWh directly from the bill. For Qatari villas, solar is for independence, backup and BeSolar export credit (0.237 QAR/kWh) — not bill savings.';
   }
 }
 function azNote(){
@@ -1313,8 +1313,8 @@ function calculate(){
   const ni=ge('r-inv-note');
   if(cVolt==='ac'){
     ni.textContent=cType==='villa'
-      ?(a?`الانفرتر الهجين الشبكي ${invKw}kW — الربط مع كهرماء يتطلب مقاول معتمد + عداد ثنائي الاتجاه، والفائض يُشترى بـ0.237 ر.ق/ك.و.س عبر BeSolar.`:`${invKw}kW hybrid on-grid — grid tie requires a Kahramaa-certified contractor + bidirectional meter; surplus bought at 0.237 QAR/kWh via BeSolar.`)
-      :(a?`الانفرتر ${invKw}kW من نوع Off-grid كل-في-واحد — يولّد شبكته الخاصة بدون كهرماء ولا يحتاج أي تصريح. المنظم والشاحن مدمجون فيه.`:`${invKw}kW off-grid all-in-one — generates its own grid, no permit required. MPPT & charger integrated.`);
+      ?(a?`الانفرتر الهجين الشبكي ${invKw}kW — الربط مع كهرماء يتطلب مقاول معتمد + عداد ثنائي الاتجاه، ويُحتسب الفائض كرصيد على الفاتورة بـ0.237 ر.ق/ك.و.س عبر BeSolar.`:`${invKw}kW hybrid on-grid — grid tie requires a Kahramaa-certified contractor + bidirectional meter; exported surplus credited on bills at 0.237 QAR/kWh via BeSolar.`)
+      :(a?`الانفرتر ${invKw}kW من نوع Off-grid كل-في-واحد — يعمل مستقلاً عن كهرماء، ولا يلزم طلب ربط عند الفصل التام. متطلبات السلامة قائمة. المنظم والشاحن مدمجون فيه.`:`${invKw}kW off-grid all-in-one — operates independently of Kahramaa; no grid-connection application if fully off-grid. Safety requirements still apply. MPPT & charger integrated.`);
     ni.style.display='block';
   }
   else ni.style.display='none';
@@ -1347,7 +1347,7 @@ function calculate(){
   tips.push(['🌪',a?'جدول التنظيف — الغبار عدوك الأول':'Cleaning Schedule — Dust is Enemy #1',a?'موسم الغبار (يونيو–أغسطس): نظّف الألواح أسبوعياً وإلا تخسر 10–15% من الإنتاج شهرياً. شتاءً: كل أسبوعين.':'Dust season (Jun–Aug): clean panels weekly or lose 10–15% of monthly output. Winter: every 2 weeks.']);
   tips.push(['🏜',a?'ألواح ثنائية الوجه على الرمل':'Bifacial Panels on Sand',a?'لو اخترت ألواح Bifacial: ارفع التركيب متراً واحداً على الأقل عن الرمل — تكسب 15–22% إنتاجاً إضافياً مجاناً من انعكاس الرمل.':'With bifacial panels: mount at least 1m above sand — gain 15–22% free extra yield from sand reflection.']);
   if(cVolt==='ac') tips.push(['💥',a?'قدرة الذروة للمحركات':'Surge Capacity for Motors',a?'المكيفات والمضخات تسحب 3–5 أضعاف قدرتها لحظة البدء — تأكد قبل الشراء أن ذروة الانفرتر (surge) تكفي لحملك الأقصى.':'ACs & pumps draw 3–5× their rating at startup — verify inverter surge rating covers your peak load before buying.']);
-  if(cType==='anah'||cType==='azbah') tips.push(['✅',a?'بدون تصاريح':'No Permits Needed',a?'نظامك خارج شبكة كهرماء كلياً — لا يحتاج طلباً أو موافقة (تأكيد رسمي من كهرماء). ركّب واشتغل مباشرة.':'Your system is fully off Kahramaa grid — no application or approval needed (official confirmation). Install and run.']);
+  if(cType!=='villa') tips.push(['✅',a?'الربط والسلامة للنظام المستقل':'Off-grid connection and safety',a?'إذا كان النظام مستقلاً تماماً عن شبكة كهرماء فلا يلزم تقديم طلب ربط لدى كهرماء. الحاسبة للتقدير الأولي وليست مخطط تنفيذ؛ راجع جهة مختصة للتصميم والتركيب ومتطلبات السلامة والموقع. <a href="https://www.km.qa/RenewableEnergy/Pages/Besolar.aspx" target="_blank" rel="noopener noreferrer">مرجع كهرماء</a>.':'A fully off-grid system does not require a Kahramaa grid-connection application. This calculator is a preliminary estimate, not an installation design. Consult a qualified installer and follow applicable site and safety requirements. <a href="https://www.km.qa/RenewableEnergy/Pages/Besolar.aspx" target="_blank" rel="noopener noreferrer">Kahramaa guidance</a>.']);
   ge('r-tips').innerHTML=tips.map(t=>`<div class="tip"><div class="tico">${t[0]}</div><div class="ttxt"><strong>${t[1]}</strong>${t[2]}</div></div>`).join('');
 
   // ── Cost estimate render ──
@@ -1997,11 +1997,11 @@ function buildSteps(cat){
   };
   const invTxt={
     villa:S(ar?'الانفرتر الهجين وقاطع AC':'Hybrid inverter & AC breaker',
-      ar?'الفيلا تحتاج انفرتر هجين شبكي معتمد (مثل Sungrow SH) يركّبه مقاول معتمد من كهرماء مع عداد ثنائي الاتجاه — الفائض يُباع بـ0.237 ر.ق/ك.و.س عبر BeSolar. قاطع AC بعد الانفرتر قبل لوحة البيت.':'The villa needs a certified hybrid on-grid inverter (e.g. Sungrow SH) installed by a Kahramaa-certified contractor with a bidirectional meter — surplus sold at 0.237 QAR/kWh via BeSolar. AC breaker after the inverter before the home panel.',['g-inv','g-house']),
+      ar?'الفيلا تحتاج انفرتر هجين شبكي معتمد (مثل Sungrow SH) يركّبه مقاول معتمد من كهرماء مع عداد ثنائي الاتجاه — يُحتسب الفائض كرصيد على الفاتورة بـ0.237 ر.ق/ك.و.س عبر BeSolar. قاطع AC بعد الانفرتر قبل لوحة البيت.':'The villa needs a certified hybrid on-grid inverter (e.g. Sungrow SH) installed by a Kahramaa-certified contractor with a bidirectional meter — exported surplus credited on bills at 0.237 QAR/kWh via BeSolar. AC breaker after the inverter before the home panel.',['g-inv','g-house']),
     anah:S(ar?'انفرتر كل-في-واحد 3kW':'3kW all-in-one inverter',
-      ar?'انفرتر Off-grid كل-في-واحد (المنظم والشاحن مدمجون فيه) — يولّد شبكته الخاصة، لا يحتاج أي تصريح من كهرماء. وصّل خرجه مباشرة لتوزيعة العنة عبر قاطع AC.':'Off-grid all-in-one (MPPT & charger integrated) — generates its own grid, no Kahramaa permit needed. Connect output directly to the camp distribution via AC breaker.',['g-inv','g-house']),
+      ar?'انفرتر Off-grid كل-في-واحد (المنظم والشاحن مدمجون فيه) — يولّد شبكة مستقلة؛ لا يلزم طلب ربط لدى كهرماء عند الفصل التام. يجب أن تراجع جهة مختصة التوصيل والحماية ومتطلبات السلامة.':'Off-grid all-in-one (MPPT & charger integrated) — generates an independent grid; no Kahramaa grid-connection application if fully off-grid. A qualified installer should review wiring, protection and safety requirements.',['g-inv','g-house']),
     azbah:S(ar?'انفرتر كل-في-واحد 5kW':'5kW all-in-one inverter',
-      ar?'انفرتر Off-grid كل-في-واحد 48V (مثل Growatt SPF 5000 ES) — يتحمل تشغيل المضخات والمكيفات. تأكد أن قدرة الذروة (surge) تغطي 3–5 أضعاف قدرة المحركات لحظة البدء. لا يحتاج تصريحاً.':'48V off-grid all-in-one (e.g. Growatt SPF 5000 ES) — handles pumps & ACs. Verify surge rating covers 3–5× motor rating at startup. No permit needed.',['g-inv','g-house']),
+      ar?'انفرتر Off-grid كل-في-واحد 48V (مثل Growatt SPF 5000 ES) — يتحمل تشغيل المضخات والمكيفات. تأكد أن قدرة الذروة (surge) تغطي 3–5 أضعاف قدرة المحركات لحظة البدء. لا يلزم طلب ربط لدى كهرماء عند الفصل التام، مع الالتزام بمتطلبات السلامة.':'48V off-grid all-in-one (e.g. Growatt SPF 5000 ES) — handles pumps & ACs. Verify surge rating covers 3–5× motor rating at startup. No Kahramaa grid-connection application if fully off-grid; safety requirements still apply.',['g-inv','g-house']),
   };
   return [
     S(ar?'اختار الموقع والاتجاه':'Choose site & orientation',
